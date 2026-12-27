@@ -1,4 +1,4 @@
-@page { size: A4; }
+@page { size: A4; margin: 75px 75px 83px; @bottom-center { content: counter(page); font-size: 9pt; color: #666; } }
 html { font-family: "TeX Gyre Termes", "Liberation Serif", "Times New Roman", serif; font-size: 11pt; line-height: 1.45; color: #111; }
 body { margin: 0; }
 h1 { font-size: 19pt; line-height: 1.25; margin: 0 0 10pt; text-align: left; font-weight: 700; }

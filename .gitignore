@@ -2,3 +2,6 @@ data/*.csv
 data/*.pkl
 figures/frame_*.png
 __pycache__/
+paper/paper.html
+.venv/
+desktop.ini

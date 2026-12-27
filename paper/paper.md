@@ -258,7 +258,7 @@ The METABRIC clinical data are publicly available from cBioPortal (study brca_me
 
 ### Code availability
 
-The Power BI file, Power Query steps, DAX measures and the Python analysis scripts are available in the author's GitHub repository (https://github.com/abuhurairahkhan1997-wq/metabric-powerbi-analysis).
+The Power BI file, Power Query steps, DAX measures and the Python analysis scripts are available in the author's GitHub repository (https://github.com/abuhurairahkhan1997-wq/METABRIC-PowerBI-Clinical-Outcomes-Analysis-Breast-Cancer).
 
 ### Use of AI tools
 
